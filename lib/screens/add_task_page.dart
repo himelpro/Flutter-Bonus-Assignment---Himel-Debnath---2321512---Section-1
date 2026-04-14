@@ -115,6 +115,7 @@ class _AddTaskPageState extends State<AddTaskPage> {
                   backgroundColor: Colors.green,
                 ),
               );
+              }
             }
           },
           style: ElevatedButton.styleFrom(

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_ui_class/providers/task_management_provider.dart';
-import 'package:flutter_ui_class/screens/UI_page.dart';
+import 'package:flutter_ui_class/screens/ui_page.dart';
 import 'package:provider/provider.dart';
 
 import 'package:firebase_core/firebase_core.dart';
@@ -29,7 +29,7 @@ class FlutterUIApp extends StatelessWidget {
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         ),
-        home: const HomePage(title: 'FLUTTER UI DEMO'),
+        home: const UiPage(),
       ),
     );
   }
